@@ -1,0 +1,18 @@
+Warning: SDK processing. This version only understands SDK XML versions up to 3 but an SDK XML file of version 4 was encountered. This can happen if you use versions of Android Studio and the command-line tools that were released at different times.
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:processDebugResources'.
+> A failure occurred while executing com.android.build.gradle.internal.res.LinkApplicationAndroidResourcesTask$TaskAction
+   > Android resource linking failed
+     ERROR: C:\Users\pc\Desktop\ãÌáÏ ÌÏíÏ\EstaLauncher\EstaLauncher\app\src\main\AndroidManifest.xml:8:5-30:19: AAPT: error: resource mipmap/ic_launcher (aka com.maea0x.estalauncher:mipmap/ic_launcher) not found.
+         
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 9m 45s

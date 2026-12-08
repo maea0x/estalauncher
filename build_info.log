@@ -1,0 +1,33 @@
+Initialized native services in: C:\Users\pc\.gradle\native
+Initialized jansi services in: C:\Users\pc\.gradle\native
+Received JVM installation metadata from 'C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot': {JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot, JAVA_VERSION=17.0.20, JAVA_VENDOR=Eclipse Adoptium, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=17.0.20+8, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=17.0.20+8, VM_VENDOR=Eclipse Adoptium, OS_ARCH=amd64}
+Checking if the launcher JVM can be re-used for build. To be re-used, the launcher JVM needs to match the parameters required for the build process: --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED -Xmx2048m -Dfile.encoding=UTF-8 -Duser.country=EG -Duser.language=ar -Duser.variant
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.7/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Starting process 'Gradle build daemon'. Working directory: C:\Users\pc\.gradle\daemon\8.7 Command: C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\bin\java.exe --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED -Xmx2048m -Dfile.encoding=UTF-8 -Duser.country=EG -Duser.language=ar -Duser.variant -cp C:\Users\pc\.gradle\wrapper\dists\gradle-8.7-bin\bhs2wmbdwecv87pi65oeuq5iu\gradle-8.7\lib\gradle-launcher-8.7.jar -javaagent:C:\Users\pc\.gradle\wrapper\dists\gradle-8.7-bin\bhs2wmbdwecv87pi65oeuq5iu\gradle-8.7\lib\agents\gradle-instrumentation-agent-8.7.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 8.7
+Successfully started process 'Gradle build daemon'
+An attempt to start the daemon took 6.434 secs.
+The client will now receive all logging from the daemon (pid: 8984). The daemon log file: C:\Users\pc\.gradle\daemon\8.7\daemon-8984.out.log
+Daemon will be stopped at the end of the build 
+Using 4 worker leases.
+Received JVM installation metadata from 'C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot': {JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot, JAVA_VERSION=17.0.20, JAVA_VENDOR=Eclipse Adoptium, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=17.0.20+8, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=17.0.20+8, VM_VENDOR=Eclipse Adoptium, OS_ARCH=amd64}
+Watching the file system is configured to be enabled if available
+Now considering [C:\Users\pc\Desktop\ãÌáÏ ÌÏíÏ\EstaLauncher\EstaLauncher] as hierarchies to watch
+File system watching is active
+Starting Build
+Settings evaluated using settings file 'C:\Users\pc\Desktop\ãÌáÏ ÌÏíÏ\EstaLauncher\EstaLauncher\settings.gradle.kts'.
+Projects loaded. Root project using build file 'C:\Users\pc\Desktop\ãÌáÏ ÌÏíÏ\EstaLauncher\EstaLauncher\build.gradle.kts'.
+Included projects: [root project 'EstaLauncher', project ':app']
+
+> Configure project :
+Evaluating root project 'EstaLauncher' using build file 'C:\Users\pc\Desktop\ãÌáÏ ÌÏíÏ\EstaLauncher\EstaLauncher\build.gradle.kts'.
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.0.20/kotlin-compiler-embeddable-2.0.20.jar to C:\Users\pc\.gradle\.tmp\gradle_download8940127620288357687bin
+Downloading https://dl.google.com/dl/android/maven2/com/android/tools/build/builder/8.6.1/builder-8.6.1.jar to C:\Users\pc\.gradle\.tmp\gradle_download13905741161537385655bin
+Downloading https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/8.6.1/gradle-8.6.1.jar to C:\Users\pc\.gradle\.tmp\gradle_download16247495110608759677bin
+Downloading https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-compiler-embeddable/2.0.20/kotlin-compiler-embeddable-2.0.20.jar to C:\Users\pc\.gradle\.tmp\gradle_download16857722535750045132bin
+Downloading https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/8.6.1/gradle-8.6.1.jar to C:\Users\pc\.gradle\.tmp\gradle_download17491404511489817861bin
+Downloading https://dl.google.com/dl/android/maven2/com/android/tools/build/builder/8.6.1/builder-8.6.1.jar to C:\Users\pc\.gradle\.tmp\gradle_download14572569092694117767bin
+I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {s}->https://dl.google.com:443: The target server failed to respond
+Retrying request to {s}->https://dl.google.com:443
+Downloading https://dl.google.com/dl/android/maven2/com/android/tools/build/builder/8.6.1/builder-8.6.1.jar to C:\Users\pc\.gradle\.tmp\gradle_download3408507125566656579bin
+
+Received command: Stop[id=d8b27163-8243-433f-8158-738cdf54afe4].
