@@ -1,4 +1,4 @@
-name: Build Esta Launcher APK
+﻿name: Build Esta Launcher APK
 
 on:
   push:
